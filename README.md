@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi 👋! My name is Mostafa Khled and I'm a fullstack web developer, from egypt
+Hi 👋! My name is Mostafa Khaled and I'm a fullstack web developer, from egypt
 
 
 ## 🌐 Socials:
